@@ -1,0 +1,72 @@
+body {
+  background-color: #13161e;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;   /* centers horizontally */
+  align-items: center;       /* centers vertically */
+}
+
+h1 {
+  text-align: center;
+  color: #ffffff;
+  font-family: 'League Spartan', Arial, sans-serif;
+  background: linear-gradient(90deg, rgba(0,123,255,0.8) 0%, rgba(255,106,0,0.8) 100%);
+  padding: 20px 40px;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: fit-content;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  background-clip: padding-box;
+  font-size: 2rem; 
+}
+
+#message, #result {
+  text-align: center;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+#guessInput {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  width: 200px;
+}
+
+#guessBtn {
+  display: block;
+  margin: 10px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  background-color: #007BFF;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.highlight {
+  color: #FFA500;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 400px;
+  margin-top: 60px;
+  margin-right: auto;
+  margin-bottom: 40px;
+  margin-left: auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px 0 rgba(0, 17, 255, 0.37);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  background-clip: padding-box;
+}
